@@ -55,18 +55,7 @@ public class Bunga {
             genap(root.right);
         }
     }
-
-    public void display() {
-        if (root == null) {
-            System.out.println("Tak de nilai lahh");
-            return;
-        }
-
-        System.out.println("Daftar nilai genap:");
-        genap(root);
-    }
-
-
+    
     public void cariBunga(NodeBunga root, String namaBunga){
         if(root == null) return;
         if(root.namaBunga.equalsIgnoreCase(namaBunga)){
